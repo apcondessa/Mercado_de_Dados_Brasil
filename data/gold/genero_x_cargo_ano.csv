@@ -1,0 +1,126 @@
+survey_year,genero,cargo_atual,profissionais
+2023,Feminino,Analista de BI/BI Analyst,108
+2023,Feminino,Analista de Dados/Data Analyst,259
+2023,Feminino,Analista de Inteligência de Mercado/Market Intelligence,14
+2023,Feminino,Analista de Negócios/Business Analyst,67
+2023,Feminino,Analista de Suporte/Analista Técnico,17
+2023,Feminino,Analytics Engineer,33
+2023,Feminino,Cientista de Dados/Data Scientist,154
+2023,Feminino,DBA/Administrador de Banco de Dados,5
+2023,Feminino,Data Product Manager/ Product Manager (PM/APM/DPM/GPM/PO),31
+2023,Feminino,Desenvolvedor/ Engenheiro de Software/ Analista de Sistemas,21
+2023,Feminino,Economista,1
+2023,Feminino,Engenheiro de Dados/Arquiteto de Dados/Data Engineer/Data Architect,125
+2023,Feminino,Engenheiro de Machine Learning/ML Engineer/AI Engineer,9
+2023,Feminino,Estatístico,6
+2023,Feminino,Outra Opção,81
+2023,Feminino,Outras Engenharias (não inclui dev),7
+2023,Feminino,Professor/Pesquisador,5
+2023,Masculino,Analista de BI/BI Analyst,397
+2023,Masculino,Analista de Dados/Data Analyst,645
+2023,Masculino,Analista de Inteligência de Mercado/Market Intelligence,25
+2023,Masculino,Analista de Negócios/Business Analyst,128
+2023,Masculino,Analista de Suporte/Analista Técnico,55
+2023,Masculino,Analytics Engineer,105
+2023,Masculino,Cientista de Dados/Data Scientist,528
+2023,Masculino,DBA/Administrador de Banco de Dados,15
+2023,Masculino,Data Product Manager/ Product Manager (PM/APM/DPM/GPM/PO),50
+2023,Masculino,Desenvolvedor/ Engenheiro de Software/ Analista de Sistemas,84
+2023,Masculino,Economista,4
+2023,Masculino,Engenheiro de Dados/Arquiteto de Dados/Data Engineer/Data Architect,557
+2023,Masculino,Engenheiro de Machine Learning/ML Engineer/AI Engineer,64
+2023,Masculino,Estatístico,13
+2023,Masculino,Outra Opção,179
+2023,Masculino,Outras Engenharias (não inclui dev),24
+2023,Masculino,Professor/Pesquisador,23
+2023,Outro,Analista de BI/BI Analyst,1
+2023,Outro,Analista de Dados/Data Analyst,2
+2023,Outro,Analytics Engineer,1
+2023,Outro,Engenheiro de Machine Learning/ML Engineer/AI Engineer,1
+2023,Outro,Outra Opção,2
+2023,Prefiro não informar,Analista de Dados/Data Analyst,1
+2023,Prefiro não informar,Cientista de Dados/Data Scientist,5
+2023,Prefiro não informar,Engenheiro de Dados/Arquiteto de Dados/Data Engineer/Data Architect,2
+2023,Prefiro não informar,Engenheiro de Machine Learning/ML Engineer/AI Engineer,1
+2023,Prefiro não informar,Estatístico,2
+2024,Feminino,Analista de BI/BI Analyst,94
+2024,Feminino,Analista de Dados/Data Analyst,286
+2024,Feminino,Analista de Negócios/Business Analyst,61
+2024,Feminino,Analista de Suporte/Analista Técnico,19
+2024,Feminino,Analytics Engineer,62
+2024,Feminino,Arquiteto de Dados/Data Architect,7
+2024,Feminino,Cientista de Dados/Data Scientist,161
+2024,Feminino,Data Product Manager/ Product Manager (PM/APM/DPM/GPM/PO),35
+2024,Feminino,Desenvolvedor/ Engenheiro de Software/ Analista de Sistemas,20
+2024,Feminino,Engenheiro de Dados/Data Engineer/Data Architect,85
+2024,Feminino,Engenheiro de Machine Learning/ML Engineer/AI Engineer,22
+2024,Feminino,Estatístico,5
+2024,Feminino,Outra Opção,79
+2024,Feminino,Outras Engenharias (não inclui dev),3
+2024,Feminino,Professor/Pesquisador,4
+2024,Masculino,Analista de BI/BI Analyst,301
+2024,Masculino,Analista de Dados/Data Analyst,670
+2024,Masculino,Analista de Negócios/Business Analyst,121
+2024,Masculino,Analista de Suporte/Analista Técnico,59
+2024,Masculino,Analytics Engineer,163
+2024,Masculino,Arquiteto de Dados/Data Architect,41
+2024,Masculino,Cientista de Dados/Data Scientist,521
+2024,Masculino,Data Product Manager/ Product Manager (PM/APM/DPM/GPM/PO),45
+2024,Masculino,Desenvolvedor/ Engenheiro de Software/ Analista de Sistemas,102
+2024,Masculino,Engenheiro de Dados/Data Engineer/Data Architect,524
+2024,Masculino,Engenheiro de Machine Learning/ML Engineer/AI Engineer,81
+2024,Masculino,Estatístico,12
+2024,Masculino,Outra Opção,175
+2024,Masculino,Outras Engenharias (não inclui dev),26
+2024,Masculino,Professor/Pesquisador,17
+2024,Outro,Analytics Engineer,1
+2024,Outro,Cientista de Dados/Data Scientist,3
+2024,Outro,Engenheiro de Dados/Data Engineer/Data Architect,1
+2024,Prefiro não informar,Analista de BI/BI Analyst,1
+2024,Prefiro não informar,Analista de Dados/Data Analyst,1
+2024,Prefiro não informar,Analista de Negócios/Business Analyst,2
+2024,Prefiro não informar,Analista de Suporte/Analista Técnico,1
+2024,Prefiro não informar,Analytics Engineer,2
+2024,Prefiro não informar,Cientista de Dados/Data Scientist,2
+2024,Prefiro não informar,Engenheiro de Dados/Data Engineer/Data Architect,3
+2025,Feminino,Analista de BI/BI Analyst,49
+2025,Feminino,Analista de Dados/Data Analyst,147
+2025,Feminino,Analista de Negócios/Business Analyst,39
+2025,Feminino,Analista de Suporte/Analista Técnico,8
+2025,Feminino,Analytics Engineer,34
+2025,Feminino,Arquiteto de Dados/Data Architect,3
+2025,Feminino,Cientista de Dados/Data Scientist,95
+2025,Feminino,Data Product Manager/ Product Manager (PM/APM/DPM/GPM/PO),14
+2025,Feminino,Desenvolvedor/ Engenheiro de Software/ Analista de Sistemas,22
+2025,Feminino,Engenheiro de Dados/Data Engineer/Data Architect,73
+2025,Feminino,Engenheiro de Machine Learning/ML Engineer/AI Engineer,16
+2025,Feminino,Estatístico,3
+2025,Feminino,Outra Opção,58
+2025,Feminino,Outras Engenharias (não inclui dev),1
+2025,Feminino,Professor/Pesquisador,6
+2025,Masculino,Analista de BI/BI Analyst,162
+2025,Masculino,Analista de Dados/Data Analyst,450
+2025,Masculino,Analista de Negócios/Business Analyst,101
+2025,Masculino,Analista de Suporte/Analista Técnico,46
+2025,Masculino,Analytics Engineer,100
+2025,Masculino,Arquiteto de Dados/Data Architect,25
+2025,Masculino,Cientista de Dados/Data Scientist,325
+2025,Masculino,Data Product Manager/ Product Manager (PM/APM/DPM/GPM/PO),19
+2025,Masculino,Desenvolvedor/ Engenheiro de Software/ Analista de Sistemas,84
+2025,Masculino,Engenheiro de Dados/Data Engineer/Data Architect,328
+2025,Masculino,Engenheiro de Machine Learning/ML Engineer/AI Engineer,89
+2025,Masculino,Estatístico,6
+2025,Masculino,Outra Opção,147
+2025,Masculino,Outras Engenharias (não inclui dev),25
+2025,Masculino,Professor/Pesquisador,10
+2025,Outro,Analista de BI/BI Analyst,2
+2025,Outro,Analista de Dados/Data Analyst,2
+2025,Outro,Analista de Negócios/Business Analyst,1
+2025,Outro,Analista de Suporte/Analista Técnico,1
+2025,Outro,Cientista de Dados/Data Scientist,1
+2025,Prefiro não informar,Analista de BI/BI Analyst,2
+2025,Prefiro não informar,Analytics Engineer,1
+2025,Prefiro não informar,Cientista de Dados/Data Scientist,3
+2025,Prefiro não informar,Engenheiro de Dados/Data Engineer/Data Architect,1
+2025,Prefiro não informar,Engenheiro de Machine Learning/ML Engineer/AI Engineer,1
+2025,Prefiro não informar,Outra Opção,1

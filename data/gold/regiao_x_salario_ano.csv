@@ -1,0 +1,194 @@
+survey_year,regiao_mora,faixa_salarial,profissionais
+2023,Centro-oeste,Acima de R$ 40.001/mês,1
+2023,Centro-oeste,de R$ 1.001/mês a R$ 2.000/mês,16
+2023,Centro-oeste,de R$ 12.001/mês a R$ 16.000/mês,38
+2023,Centro-oeste,de R$ 16.001/mês a R$ 20.000/mês,26
+2023,Centro-oeste,de R$ 2.001/mês a R$ 3.000/mês,24
+2023,Centro-oeste,de R$ 20.001/mês a R$ 25.000/mês,16
+2023,Centro-oeste,de R$ 25.001/mês a R$ 30.000/mês,9
+2023,Centro-oeste,de R$ 3.001/mês a R$ 4.000/mês,19
+2023,Centro-oeste,de R$ 30.001/mês a R$ 40.000/mês,5
+2023,Centro-oeste,de R$ 4.001/mês a R$ 6.000/mês,45
+2023,Centro-oeste,de R$ 6.001/mês a R$ 8.000/mês,39
+2023,Centro-oeste,de R$ 8.001/mês a R$ 12.000/mês,66
+2023,Nordeste,Acima de R$ 40.001/mês,4
+2023,Nordeste,Menos de R$ 1.000/mês,7
+2023,Nordeste,de R$ 1.001/mês a R$ 2.000/mês,41
+2023,Nordeste,de R$ 12.001/mês a R$ 16.000/mês,60
+2023,Nordeste,de R$ 16.001/mês a R$ 20.000/mês,19
+2023,Nordeste,de R$ 2.001/mês a R$ 3.000/mês,44
+2023,Nordeste,de R$ 20.001/mês a R$ 25.000/mês,11
+2023,Nordeste,de R$ 25.001/mês a R$ 30.000/mês,5
+2023,Nordeste,de R$ 3.001/mês a R$ 4.000/mês,54
+2023,Nordeste,de R$ 30.001/mês a R$ 40.000/mês,1
+2023,Nordeste,de R$ 4.001/mês a R$ 6.000/mês,94
+2023,Nordeste,de R$ 6.001/mês a R$ 8.000/mês,63
+2023,Nordeste,de R$ 8.001/mês a R$ 12.000/mês,98
+2023,Norte,Menos de R$ 1.000/mês,2
+2023,Norte,de R$ 1.001/mês a R$ 2.000/mês,5
+2023,Norte,de R$ 12.001/mês a R$ 16.000/mês,3
+2023,Norte,de R$ 16.001/mês a R$ 20.000/mês,1
+2023,Norte,de R$ 2.001/mês a R$ 3.000/mês,4
+2023,Norte,de R$ 20.001/mês a R$ 25.000/mês,1
+2023,Norte,de R$ 25.001/mês a R$ 30.000/mês,2
+2023,Norte,de R$ 3.001/mês a R$ 4.000/mês,7
+2023,Norte,de R$ 30.001/mês a R$ 40.000/mês,1
+2023,Norte,de R$ 4.001/mês a R$ 6.000/mês,12
+2023,Norte,de R$ 6.001/mês a R$ 8.000/mês,14
+2023,Norte,de R$ 8.001/mês a R$ 12.000/mês,17
+2023,Sudeste,Acima de R$ 40.001/mês,46
+2023,Sudeste,Menos de R$ 1.000/mês,12
+2023,Sudeste,de R$ 1.001/mês a R$ 2.000/mês,119
+2023,Sudeste,de R$ 101/mês a R$ 2.000/mês,1
+2023,Sudeste,de R$ 12.001/mês a R$ 16.000/mês,423
+2023,Sudeste,de R$ 16.001/mês a R$ 20.000/mês,222
+2023,Sudeste,de R$ 2.001/mês a R$ 3.000/mês,164
+2023,Sudeste,de R$ 20.001/mês a R$ 25.000/mês,129
+2023,Sudeste,de R$ 25.001/mês a R$ 30.000/mês,85
+2023,Sudeste,de R$ 3.001/mês a R$ 4.000/mês,189
+2023,Sudeste,de R$ 30.001/mês a R$ 40.000/mês,60
+2023,Sudeste,de R$ 4.001/mês a R$ 6.000/mês,414
+2023,Sudeste,de R$ 6.001/mês a R$ 8.000/mês,390
+2023,Sudeste,de R$ 8.001/mês a R$ 12.000/mês,636
+2023,Sul,Acima de R$ 40.001/mês,11
+2023,Sul,Menos de R$ 1.000/mês,6
+2023,Sul,de R$ 1.001/mês a R$ 2.000/mês,31
+2023,Sul,de R$ 12.001/mês a R$ 16.000/mês,113
+2023,Sul,de R$ 16.001/mês a R$ 20.000/mês,47
+2023,Sul,de R$ 2.001/mês a R$ 3.000/mês,52
+2023,Sul,de R$ 20.001/mês a R$ 25.000/mês,30
+2023,Sul,de R$ 25.001/mês a R$ 30.000/mês,16
+2023,Sul,de R$ 3.001/mês a R$ 4.000/mês,80
+2023,Sul,de R$ 30.001/mês a R$ 40.000/mês,8
+2023,Sul,de R$ 4.001/mês a R$ 6.000/mês,175
+2023,Sul,de R$ 6.001/mês a R$ 8.000/mês,123
+2023,Sul,de R$ 8.001/mês a R$ 12.000/mês,194
+2024,Centro-oeste,Menos de R$ 1.000/mês,6
+2024,Centro-oeste,de R$ 1.001/mês a R$ 2.000/mês,17
+2024,Centro-oeste,de R$ 12.001/mês a R$ 16.000/mês,38
+2024,Centro-oeste,de R$ 16.001/mês a R$ 20.000/mês,23
+2024,Centro-oeste,de R$ 2.001/mês a R$ 3.000/mês,22
+2024,Centro-oeste,de R$ 20.001/mês a R$ 25.000/mês,14
+2024,Centro-oeste,de R$ 25.001/mês a R$ 30.000/mês,9
+2024,Centro-oeste,de R$ 3.001/mês a R$ 4.000/mês,17
+2024,Centro-oeste,de R$ 30.001/mês a R$ 40.000/mês,10
+2024,Centro-oeste,de R$ 4.001/mês a R$ 6.000/mês,49
+2024,Centro-oeste,de R$ 6.001/mês a R$ 8.000/mês,49
+2024,Centro-oeste,de R$ 8.001/mês a R$ 12.000/mês,46
+2024,Nordeste,Acima de R$ 40.001/mês,8
+2024,Nordeste,Menos de R$ 1.000/mês,10
+2024,Nordeste,de R$ 1.001/mês a R$ 2.000/mês,35
+2024,Nordeste,de R$ 12.001/mês a R$ 16.000/mês,59
+2024,Nordeste,de R$ 16.001/mês a R$ 20.000/mês,32
+2024,Nordeste,de R$ 2.001/mês a R$ 3.000/mês,31
+2024,Nordeste,de R$ 20.001/mês a R$ 25.000/mês,7
+2024,Nordeste,de R$ 25.001/mês a R$ 30.000/mês,9
+2024,Nordeste,de R$ 3.001/mês a R$ 4.000/mês,26
+2024,Nordeste,de R$ 30.001/mês a R$ 40.000/mês,8
+2024,Nordeste,de R$ 4.001/mês a R$ 6.000/mês,68
+2024,Nordeste,de R$ 6.001/mês a R$ 8.000/mês,66
+2024,Nordeste,de R$ 8.001/mês a R$ 12.000/mês,88
+2024,Norte,Menos de R$ 1.000/mês,1
+2024,Norte,de R$ 1.001/mês a R$ 2.000/mês,4
+2024,Norte,de R$ 12.001/mês a R$ 16.000/mês,6
+2024,Norte,de R$ 16.001/mês a R$ 20.000/mês,4
+2024,Norte,de R$ 2.001/mês a R$ 3.000/mês,7
+2024,Norte,de R$ 20.001/mês a R$ 25.000/mês,1
+2024,Norte,de R$ 25.001/mês a R$ 30.000/mês,1
+2024,Norte,de R$ 3.001/mês a R$ 4.000/mês,7
+2024,Norte,de R$ 30.001/mês a R$ 40.000/mês,1
+2024,Norte,de R$ 4.001/mês a R$ 6.000/mês,5
+2024,Norte,de R$ 6.001/mês a R$ 8.000/mês,6
+2024,Norte,de R$ 8.001/mês a R$ 12.000/mês,14
+2024,Sudeste,Acima de R$ 40.001/mês,67
+2024,Sudeste,Menos de R$ 1.000/mês,10
+2024,Sudeste,de R$ 1.001/mês a R$ 2.000/mês,80
+2024,Sudeste,de R$ 12.001/mês a R$ 16.000/mês,458
+2024,Sudeste,de R$ 16.001/mês a R$ 20.000/mês,302
+2024,Sudeste,de R$ 2.001/mês a R$ 3.000/mês,119
+2024,Sudeste,de R$ 20.001/mês a R$ 25.000/mês,166
+2024,Sudeste,de R$ 25.001/mês a R$ 30.000/mês,111
+2024,Sudeste,de R$ 3.001/mês a R$ 4.000/mês,145
+2024,Sudeste,de R$ 30.001/mês a R$ 40.000/mês,107
+2024,Sudeste,de R$ 4.001/mês a R$ 6.000/mês,317
+2024,Sudeste,de R$ 6.001/mês a R$ 8.000/mês,373
+2024,Sudeste,de R$ 8.001/mês a R$ 12.000/mês,685
+2024,Sul,Acima de R$ 40.001/mês,13
+2024,Sul,Menos de R$ 1.000/mês,5
+2024,Sul,de R$ 1.001/mês a R$ 2.000/mês,19
+2024,Sul,de R$ 12.001/mês a R$ 16.000/mês,146
+2024,Sul,de R$ 16.001/mês a R$ 20.000/mês,78
+2024,Sul,de R$ 2.001/mês a R$ 3.000/mês,56
+2024,Sul,de R$ 20.001/mês a R$ 25.000/mês,36
+2024,Sul,de R$ 25.001/mês a R$ 30.000/mês,15
+2024,Sul,de R$ 3.001/mês a R$ 4.000/mês,73
+2024,Sul,de R$ 30.001/mês a R$ 40.000/mês,15
+2024,Sul,de R$ 4.001/mês a R$ 6.000/mês,151
+2024,Sul,de R$ 6.001/mês a R$ 8.000/mês,150
+2024,Sul,de R$ 8.001/mês a R$ 12.000/mês,232
+2025,Centro-oeste,Acima de R$ 40.001/mês,9
+2025,Centro-oeste,Menos de R$ 1.000/mês,2
+2025,Centro-oeste,de R$ 1.001/mês a R$ 2.000/mês,8
+2025,Centro-oeste,de R$ 12.001/mês a R$ 16.000/mês,25
+2025,Centro-oeste,de R$ 16.001/mês a R$ 20.000/mês,16
+2025,Centro-oeste,de R$ 2.001/mês a R$ 3.000/mês,8
+2025,Centro-oeste,de R$ 20.001/mês a R$ 25.000/mês,19
+2025,Centro-oeste,de R$ 25.001/mês a R$ 30.000/mês,10
+2025,Centro-oeste,de R$ 3.001/mês a R$ 4.000/mês,14
+2025,Centro-oeste,de R$ 30.001/mês a R$ 40.000/mês,5
+2025,Centro-oeste,de R$ 4.001/mês a R$ 6.000/mês,30
+2025,Centro-oeste,de R$ 6.001/mês a R$ 8.000/mês,22
+2025,Centro-oeste,de R$ 8.001/mês a R$ 12.000/mês,53
+2025,Nordeste,Acima de R$ 40.001/mês,7
+2025,Nordeste,Menos de R$ 1.000/mês,3
+2025,Nordeste,de R$ 1.001/mês a R$ 2.000/mês,23
+2025,Nordeste,de R$ 12.001/mês a R$ 16.000/mês,52
+2025,Nordeste,de R$ 16.001/mês a R$ 20.000/mês,24
+2025,Nordeste,de R$ 2.001/mês a R$ 3.000/mês,22
+2025,Nordeste,de R$ 20.001/mês a R$ 25.000/mês,14
+2025,Nordeste,de R$ 25.001/mês a R$ 30.000/mês,6
+2025,Nordeste,de R$ 3.001/mês a R$ 4.000/mês,19
+2025,Nordeste,de R$ 30.001/mês a R$ 40.000/mês,1
+2025,Nordeste,de R$ 4.001/mês a R$ 6.000/mês,40
+2025,Nordeste,de R$ 6.001/mês a R$ 8.000/mês,43
+2025,Nordeste,de R$ 8.001/mês a R$ 12.000/mês,75
+2025,Norte,Acima de R$ 40.001/mês,2
+2025,Norte,Menos de R$ 1.000/mês,3
+2025,Norte,de R$ 1.001/mês a R$ 2.000/mês,1
+2025,Norte,de R$ 12.001/mês a R$ 16.000/mês,5
+2025,Norte,de R$ 16.001/mês a R$ 20.000/mês,5
+2025,Norte,de R$ 2.001/mês a R$ 3.000/mês,3
+2025,Norte,de R$ 20.001/mês a R$ 25.000/mês,2
+2025,Norte,de R$ 25.001/mês a R$ 30.000/mês,1
+2025,Norte,de R$ 3.001/mês a R$ 4.000/mês,3
+2025,Norte,de R$ 30.001/mês a R$ 40.000/mês,1
+2025,Norte,de R$ 4.001/mês a R$ 6.000/mês,2
+2025,Norte,de R$ 6.001/mês a R$ 8.000/mês,4
+2025,Norte,de R$ 8.001/mês a R$ 12.000/mês,4
+2025,Sudeste,Acima de R$ 40.001/mês,63
+2025,Sudeste,Menos de R$ 1.000/mês,8
+2025,Sudeste,de R$ 1.001/mês a R$ 2.000/mês,63
+2025,Sudeste,de R$ 12.001/mês a R$ 16.000/mês,299
+2025,Sudeste,de R$ 16.001/mês a R$ 20.000/mês,221
+2025,Sudeste,de R$ 2.001/mês a R$ 3.000/mês,81
+2025,Sudeste,de R$ 20.001/mês a R$ 25.000/mês,146
+2025,Sudeste,de R$ 25.001/mês a R$ 30.000/mês,95
+2025,Sudeste,de R$ 25.001/mês a R$ 3000/mês,1
+2025,Sudeste,de R$ 3.001/mês a R$ 4.000/mês,87
+2025,Sudeste,de R$ 30.001/mês a R$ 40.000/mês,79
+2025,Sudeste,de R$ 4.001/mês a R$ 6.000/mês,209
+2025,Sudeste,de R$ 6.001/mês a R$ 8.000/mês,217
+2025,Sudeste,de R$ 8.001/mês a R$ 12.000/mês,456
+2025,Sul,Acima de R$ 40.001/mês,15
+2025,Sul,Menos de R$ 1.000/mês,2
+2025,Sul,de R$ 1.001/mês a R$ 2.000/mês,20
+2025,Sul,de R$ 12.001/mês a R$ 16.000/mês,84
+2025,Sul,de R$ 16.001/mês a R$ 20.000/mês,45
+2025,Sul,de R$ 2.001/mês a R$ 3.000/mês,15
+2025,Sul,de R$ 20.001/mês a R$ 25.000/mês,25
+2025,Sul,de R$ 25.001/mês a R$ 30.000/mês,15
+2025,Sul,de R$ 3.001/mês a R$ 4.000/mês,34
+2025,Sul,de R$ 30.001/mês a R$ 40.000/mês,15
+2025,Sul,de R$ 4.001/mês a R$ 6.000/mês,58
+2025,Sul,de R$ 6.001/mês a R$ 8.000/mês,74
+2025,Sul,de R$ 8.001/mês a R$ 12.000/mês,108
