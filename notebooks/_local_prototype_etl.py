@@ -18,16 +18,18 @@ from pathlib import Path
 
 import pandas as pd
 
-BASE = Path(__file__).resolve().parents[2]  # .../Tech Challenge
-SOL = BASE / "Solucao"
-BRONZE = SOL / "data" / "bronze"
-SILVER = SOL / "data" / "silver"
-GOLD = SOL / "data" / "gold"
+BASE = Path(__file__).resolve().parents[1]
+
+SOL = BASE
+
+BRONZE = BASE / "data" / "bronze"
+SILVER = BASE / "data" / "silver"
+GOLD = BASE / "data" / "gold"
 
 RAW_FILES = {
-    2023: BASE / "State_of_data_BR_2023_Kaggle - df_survey_2023.csv",
-    2024: BASE / "Final Dataset - State of Data 2024 - Kaggle - df_survey_2024.csv",
-    2025: BASE / "Final Dataset - State of Data 2025-2026 - Kaggle.csv",
+    2023: BASE / "data" / "raw" / "state_of_data_2023.csv",
+    2024: BASE / "data" / "raw" / "state_of_data_2024.csv",
+    2025: BASE / "data" / "raw" / "state_of_data_2025.csv",
 }
 
 
