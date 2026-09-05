@@ -72,8 +72,8 @@ Tech Challenge/
 Requer Python 3 com `pandas`, `matplotlib`, `numpy`.
 
 ```bash
-python Solucao/notebooks/_local_prototype_etl.py      # gera bronze/silver/gold localmente
-python Solucao/notebooks/_local_analysis_charts.py    # gera os gráficos + insights.json
+python ./notebooks/_local_prototype_etl.py      # gera bronze/silver/gold localmente
+python ./notebooks/_local_analysis_charts.py    # gera os gráficos + insights.json
 ```
 
 Esses dois scripts replicam, em pandas, exatamente a mesma lógica dos notebooks PySpark — foram usados para validar a harmonização de schema e as agregações antes de portar para o Glue.
