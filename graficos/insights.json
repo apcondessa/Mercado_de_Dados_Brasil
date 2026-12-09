@@ -1,0 +1,110 @@
+{
+  "top_cargos_2025": {
+    "Engenheiro de Machine Learning/ML Engineer/AI Engineer": 4.2,
+    "Analytics Engineer": 5.4,
+    "Analista de Negócios/Business Analyst": 5.6,
+    "Outra Opção": 8.2,
+    "Analista de BI/BI Analyst": 8.6,
+    "Cientista de Dados/Data Scientist": 17.0,
+    "Engenheiro de Dados/Data Engineer": 17.2,
+    "Analista de Dados/Data Analyst": 24.0
+  },
+  "salario_medio_por_senioridade_2025": {
+    "Júnior": 4153.0,
+    "Pleno": 8304.0,
+    "Sênior": 14501.0,
+    "Especialista/Staff+": 20098.0
+  },
+  "pct_feminino_por_ano": {
+    "2023": 24.4,
+    "2024": 23.5,
+    "2025": 22.0
+  },
+  "pct_feminino_por_senioridade_2025": {
+    "Júnior": 28.5,
+    "Pleno": 22.5,
+    "Sênior": 20.9,
+    "Especialista/Staff+": 20.2
+  },
+  "linguagens_2025_pct": {
+    "lang_scala": 2.0,
+    "lang_r": 9.4,
+    "lang_sql": 50.5,
+    "lang_python": 55.2
+  },
+  "cloud_por_ano_pct": {
+    "2023": {
+      "cloud_aws": 20.9,
+      "cloud_azure": 28.9,
+      "cloud_gcp": 21.6
+    },
+    "2024": {
+      "cloud_aws": 30.4,
+      "cloud_azure": 21.2,
+      "cloud_gcp": 20.1
+    },
+    "2025": {
+      "cloud_aws": 29.0,
+      "cloud_azure": 20.9,
+      "cloud_gcp": 18.5
+    }
+  },
+  "bi_2025_pct": {
+    "bi_quicksight": 4.1,
+    "bi_tableau": 8.2,
+    "bi_looker": 13.6,
+    "bi_powerbi": 35.6
+  },
+  "ia_generativa_prioridade_2025_pct": {
+    "Prioridade da empresa": 60.6,
+    "Iniciativa pontual, sem foco": 25.9,
+    "Não é prioridade": 11.3,
+    "Não sabe opinar": 2.1
+  },
+  "uso_chatgpt_pct": {
+    "2024": {
+      "Outro": 6.2,
+      "Usa (empresa paga)": 19.3,
+      "Usa (gratuito)": 51.3,
+      "Usa (paga do bolso)": 14.5,
+      "Usa (tipo Copilot)": 8.8
+    },
+    "2025": {
+      "Outro": 1.9,
+      "Usa (empresa paga)": 42.4,
+      "Usa (gratuito)": 27.5,
+      "Usa (paga do bolso)": 22.5,
+      "Usa (tipo Copilot)": 5.8
+    }
+  },
+  "salario_medio_por_regiao_2025": {
+    "Nordeste": 10352.0,
+    "Sul": 12258.0,
+    "Norte": 12737.0,
+    "Centro-oeste": 12876.0,
+    "Sudeste": 13572.0
+  },
+  "modelo_trabalho_pct_por_ano": {
+    "2023": {
+      "100% presencial": 16.6,
+      "100% remoto": 46.3,
+      "Híbrido": 37.1
+    },
+    "2024": {
+      "100% presencial": 16.3,
+      "100% remoto": 45.7,
+      "Híbrido": 38.0
+    },
+    "2025": {
+      "100% presencial": 1.9,
+      "100% remoto": 42.1,
+      "Híbrido": 56.0
+    }
+  },
+  "maturidade_dados_2025_pct": {
+    "data_lake": 82.1,
+    "data_warehouse": 82.6,
+    "n_respondentes_data_lake": 563,
+    "n_respondentes_data_warehouse": 546
+  }
+}

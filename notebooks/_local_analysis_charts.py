@@ -1,11 +1,11 @@
 """
 Analise exploratoria (camada Gold) + geracao dos graficos executivos.
 
-Le Solucao/data/silver/profissionais_dados_2023_2025.csv (gerado por
+Le data/silver/profissionais_dados_2023_2025.csv (gerado por
 _local_prototype_etl.py), responde as 7 perguntas de negocio do Tech Challenge
 e salva:
-  - PNGs em Solucao/graficos/  (para o PPTX)
-  - Solucao/graficos/insights.json (numeros-chave para a narrativa)
+  - PNGs em graficos/  (para o PPTX)
+  - graficos/insights.json (numeros-chave para a narrativa)
 
 Paleta de cores segue a skill de dataviz (references/palette.md): ordem
 categorica fixa e rampa sequencial azul para series ordenadas no tempo (anos).

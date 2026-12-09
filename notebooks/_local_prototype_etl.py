@@ -3,13 +3,13 @@ Prototipo LOCAL (pandas) do pipeline Bronze -> Silver -> Gold.
 
 Este script roda fora da AWS apenas para validar a logica de harmonizacao
 das 3 pesquisas (2023, 2024, 2025-2026) antes de portar para PySpark/Glue.
-A logica aqui e espelhada nos notebooks 01/02/03 em Solucao/notebooks/,
+A logica aqui e espelhada nos notebooks 01/02/03 em notebooks/,
 que sao a versao "oficial" para rodar no Glue Studio Notebook (Spark).
 
 Saidas:
-  Solucao/data/bronze/  -> CSVs originais copiados (ingestao "as-is")
-  Solucao/data/silver/  -> schema harmonizado, 1 linha por respondente, colunas padronizadas
-  Solucao/data/gold/    -> tabelas agregadas prontas para consumo analitico (Athena/BI)
+  data/bronze/  -> CSVs originais copiados (ingestao "as-is")
+  data/silver/  -> schema harmonizado, 1 linha por respondente, colunas padronizadas
+  data/gold/    -> tabelas agregadas prontas para consumo analitico (Athena/BI)
 """
 import ast
 import re
@@ -18,17 +18,13 @@ from pathlib import Path
 
 import pandas as pd
 
-BASE = Path(__file__).resolve().parents[2]  # .../Tech Challenge
-SOL = BASE / "Solucao"
+SOL = Path(__file__).resolve().parents[1]  # raiz do repositorio
 BRONZE = SOL / "data" / "bronze"
 SILVER = SOL / "data" / "silver"
 GOLD = SOL / "data" / "gold"
 
-RAW_FILES = {
-    2023: BASE / "State_of_data_BR_2023_Kaggle - df_survey_2023.csv",
-    2024: BASE / "Final Dataset - State of Data 2024 - Kaggle - df_survey_2024.csv",
-    2025: BASE / "Final Dataset - State of Data 2025-2026 - Kaggle.csv",
-}
+RAW = SOL / "data" / "raw"
+RAW_FILES = {year: RAW / f"state_of_data_{year}.csv" for year in (2023, 2024, 2025)}
 
 
 # ---------------------------------------------------------------------------
