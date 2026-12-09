@@ -89,6 +89,12 @@ Resumo rápido:
 2. Criar um Glue Studio Notebook por upload de cada `.ipynb` (`01` → `02` → `03`, nessa ordem), ajustando a variável `BUCKET` em cada um para o nome do bucket criado.
 3. Configurar o Athena (query result location no S3) e rodar as consultas de `consultas_athena.sql`.
 
+### 4.3. Consultas direto nos arquivos (DuckDB) e reprodução local do Athena
+
+- `consultas/01_bronze.sql`, `02_silver.sql` e `03_gold.sql`: consultas SQL por camada que leem os CSVs de `data/` direto (DuckDB, sem AWS). Rode com `python consultas/rodar_consultas.py`; os resultados ficam em `consultas/resultados/`.
+- `consultas/reproduzir_athena_local.py`: recria as tabelas Gold com a mesma lógica do notebook 03 e roda as mesmas consultas de `consultas_athena.sql` sobre a Silver local, gerando `notebooks/Athena_local/Q*_P*.csv` com os **3 anos** (ver limitação abaixo).
+- Diagrama das camadas: `diagrama/camadas_bronze_silver_gold.png` (e versão Mermaid em `.md`).
+
 ## 5. Principais achados
 
 - **Estrutura do mercado**: Analista de Dados é o cargo mais comum (24% em 2025), seguido por Engenheiro de Dados (17,2%) e Cientista de Dados (17,0%). CLT continua o vínculo dominante (~65-73%).
@@ -103,6 +109,7 @@ Detalhamento completo, gráficos e recomendações estratégicas no material exe
 
 ## 6. Limitações dos dados
 
+- **Resultados exportados do Athena (`notebooks/Athena/`) só trazem 2023 com valores.** No notebook 02 da execução na AWS, a Bronze foi lida com `spark.read.parquet` sobre todas as partições de uma vez; como cada edição tem colunas diferentes, o Spark adotou o schema de 2023 e as colunas de 2024/2025 ficaram nulas. O notebook 02 já foi corrigido (lê cada partição `survey_year=AAAA` com o seu próprio schema), mas o ambiente do AWS Academy Lab não estava mais disponível para reprocessar. Os números da análise e da apresentação vêm da Silver local (validada com os 3 anos) e as consultas do Athena foram reproduzidas localmente em `notebooks/Athena_local/` (para 2023, Q1, Q3, Q5, Q6 e Q7 batem exatamente com o Athena; em Q4 o Athena calculou o % só sobre quem marcou alguma opção, enquanto a versão local usa todos os respondentes, mesmo critério da apresentação).
 - Amostra voluntária/auto-selecionada (comunidade Data Hackers), não probabilística.
 - Faixas salariais são coletadas em intervalos (buckets); valores "médios" usados na análise são estimativas a partir do ponto médio de cada faixa.
 - Tamanho da amostra caiu de 5.217 (2024) para 3.495 (2025-2026) — parte das variações ano a ano pode refletir mudança de composição da amostra.

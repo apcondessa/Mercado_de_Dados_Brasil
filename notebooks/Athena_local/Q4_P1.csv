@@ -1,0 +1,4 @@
+﻿survey_year,lang_python,lang_sql,lang_r,lang_java,lang_scala,lang_javascript,cloud_aws,cloud_azure,cloud_gcp,bi_powerbi,bi_tableau,bi_looker,bi_quicksight
+2023,53.4,59.6,7.7,6.7,2.5,5.3,20.9,28.9,21.6,40.7,13.5,17.0,2.6
+2024,56.3,60.3,6.7,5.6,2.4,4.3,30.4,21.2,20.1,38.3,13.2,15.9,3.2
+2025,55.2,50.5,9.4,,2.0,,29.0,20.9,18.5,35.6,8.2,13.6,4.1
