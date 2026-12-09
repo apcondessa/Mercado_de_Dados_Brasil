@@ -12,6 +12,8 @@
 - Pedro Paulo Goes Alves — RM370771
 - João Vicente da Rosa da Silveira — RM372552
 
+**Minha participação (Ana):** participei de todas as etapas, da ingestão no S3 à apresentação executiva: notebooks PySpark das camadas Bronze, Silver e Gold no AWS Glue, consultas no Athena, protótipo local e gráficos, análise dos resultados e publicação no GitHub.
+
 ---
 
 ## 1. Contexto do desafio
